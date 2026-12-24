@@ -1,0 +1,264 @@
+{
+  "status": "PROVISIONAL_PENDING_HUMAN_REVIEW",
+  "finalized": false,
+  "watermarked_images_blocked": {
+    "EnfermedadesHoja_v1.0/dataset/train/tuberculosis/6aabad027f8154b22e71549a.jpg": "shutterstock",
+    "EnfermedadesHoja_v1.0/dataset/test/tuberculosis/6aabad027f8154b22e7154b1.jpg": "alamy stock photo"
+  },
+  "canonical_dependency_blocked_count": 118,
+  "cross_class_cross_split_clusters_total": 121,
+  "dual_track_review_extension_rows": 1840,
+  "track_a_olive_leaf": {
+    "total_rows": 12157,
+    "approved_training_samples": 0,
+    "by_eligibility_status": {
+      "EXCLUDED_DUPLICATE": 1477,
+      "INELIGIBLE_CANONICAL_DEPENDENCY": 118,
+      "INELIGIBLE_TRACK_A_UNVERIFIED_NON_LEAF": 491,
+      "INELIGIBLE_UNRESOLVED_CONFLICT": 712,
+      "INELIGIBLE_WATERMARK_LICENSE_PENDING": 2,
+      "PENDING_HUMAN_REVIEW": 476,
+      "PROVISIONAL_LEAF_CANDIDATE_UNVERIFIED": 8881
+    },
+    "by_review_status": {
+      "EXCLUDED_MONO_CLASS_DUPLICATE": 1477,
+      "PENDING_CANONICAL_REVIEW": 118,
+      "PENDING_HUMAN_REVIEW": 1188,
+      "PENDING_LICENSE_AND_HUMAN_REVIEW": 2,
+      "PENDING_ORGAN_AND_CONDITION_REVIEW": 491,
+      "UNVERIFIED_PROVISIONAL": 8881
+    },
+    "by_organ": {
+      "UNKNOWN": 12157
+    },
+    "by_split_and_eligibility": {
+      "test": {
+        "EXCLUDED_DUPLICATE": 25,
+        "INELIGIBLE_CANONICAL_DEPENDENCY": 2,
+        "INELIGIBLE_TRACK_A_UNVERIFIED_NON_LEAF": 48,
+        "INELIGIBLE_UNRESOLVED_CONFLICT": 75,
+        "INELIGIBLE_WATERMARK_LICENSE_PENDING": 1,
+        "PENDING_HUMAN_REVIEW": 74,
+        "PROVISIONAL_LEAF_CANDIDATE_UNVERIFIED": 945
+      },
+      "train": {
+        "EXCLUDED_DUPLICATE": 1394,
+        "INELIGIBLE_CANONICAL_DEPENDENCY": 112,
+        "INELIGIBLE_TRACK_A_UNVERIFIED_NON_LEAF": 393,
+        "INELIGIBLE_UNRESOLVED_CONFLICT": 570,
+        "INELIGIBLE_WATERMARK_LICENSE_PENDING": 1,
+        "PENDING_HUMAN_REVIEW": 320,
+        "PROVISIONAL_LEAF_CANDIDATE_UNVERIFIED": 7019
+      },
+      "val": {
+        "EXCLUDED_DUPLICATE": 58,
+        "INELIGIBLE_CANONICAL_DEPENDENCY": 4,
+        "INELIGIBLE_TRACK_A_UNVERIFIED_NON_LEAF": 50,
+        "INELIGIBLE_UNRESOLVED_CONFLICT": 67,
+        "PENDING_HUMAN_REVIEW": 82,
+        "PROVISIONAL_LEAF_CANDIDATE_UNVERIFIED": 917
+      }
+    },
+    "by_class_and_eligibility": {
+      "aculus_olearius": {
+        "EXCLUDED_DUPLICATE": 170,
+        "INELIGIBLE_CANONICAL_DEPENDENCY": 6,
+        "INELIGIBLE_UNRESOLVED_CONFLICT": 13,
+        "PENDING_HUMAN_REVIEW": 46,
+        "PROVISIONAL_LEAF_CANDIDATE_UNVERIFIED": 1858
+      },
+      "antracnosis": {
+        "INELIGIBLE_TRACK_A_UNVERIFIED_NON_LEAF": 248
+      },
+      "cochinilla_tizne": {
+        "INELIGIBLE_UNRESOLVED_CONFLICT": 268,
+        "PENDING_HUMAN_REVIEW": 82,
+        "PROVISIONAL_LEAF_CANDIDATE_UNVERIFIED": 1101
+      },
+      "deficiencia_nutricional": {
+        "PENDING_HUMAN_REVIEW": 31,
+        "PROVISIONAL_LEAF_CANDIDATE_UNVERIFIED": 222
+      },
+      "fumagina": {
+        "PENDING_HUMAN_REVIEW": 33,
+        "PROVISIONAL_LEAF_CANDIDATE_UNVERIFIED": 204
+      },
+      "repilo": {
+        "EXCLUDED_DUPLICATE": 770,
+        "INELIGIBLE_CANONICAL_DEPENDENCY": 37,
+        "INELIGIBLE_UNRESOLVED_CONFLICT": 9,
+        "PENDING_HUMAN_REVIEW": 89,
+        "PROVISIONAL_LEAF_CANDIDATE_UNVERIFIED": 2561
+      },
+      "sano": {
+        "EXCLUDED_DUPLICATE": 537,
+        "INELIGIBLE_CANONICAL_DEPENDENCY": 69,
+        "INELIGIBLE_UNRESOLVED_CONFLICT": 421,
+        "PENDING_HUMAN_REVIEW": 195,
+        "PROVISIONAL_LEAF_CANDIDATE_UNVERIFIED": 2686
+      },
+      "tuberculosis": {
+        "INELIGIBLE_CANONICAL_DEPENDENCY": 6,
+        "INELIGIBLE_TRACK_A_UNVERIFIED_NON_LEAF": 243,
+        "INELIGIBLE_UNRESOLVED_CONFLICT": 1,
+        "INELIGIBLE_WATERMARK_LICENSE_PENDING": 2
+      },
+      "virosis": {
+        "PROVISIONAL_LEAF_CANDIDATE_UNVERIFIED": 249
+      }
+    },
+    "leakage_check": {
+      "residual_mono_class_cross_split_clusters": 0,
+      "residual_cross_class_cross_split_clusters_in_active_pool": 0
+    },
+    "shortcut_exposure": {
+      "candidate_or_pending_images": 9357,
+      "native_224x224_count": 739,
+      "rgba_panoramic_count": 321,
+      "by_original_label": {
+        "aculus_olearius": 1904,
+        "cochinilla_tizne": 1183,
+        "deficiencia_nutricional": 253,
+        "fumagina": 237,
+        "repilo": 2650,
+        "sano": 2881,
+        "virosis": 249
+      },
+      "by_split": {
+        "test": 1019,
+        "train": 7339,
+        "val": 999
+      }
+    }
+  },
+  "track_b_olive_tree_health": {
+    "total_rows": 12157,
+    "approved_training_samples": 0,
+    "by_eligibility_status": {
+      "EXCLUDED_DUPLICATE": 1477,
+      "INELIGIBLE_CANONICAL_DEPENDENCY": 118,
+      "INELIGIBLE_UNRESOLVED_CONFLICT": 712,
+      "INELIGIBLE_WATERMARK_LICENSE_PENDING": 2,
+      "PENDING_HUMAN_REVIEW": 476,
+      "PENDING_REVIEW_TRACK_B_CANDIDATE": 491,
+      "PROVISIONAL_LEAF_CANDIDATE_UNVERIFIED": 8881
+    },
+    "by_review_status": {
+      "EXCLUDED_MONO_CLASS_DUPLICATE": 1477,
+      "PENDING_CANONICAL_REVIEW": 118,
+      "PENDING_HUMAN_REVIEW": 1188,
+      "PENDING_LICENSE_AND_HUMAN_REVIEW": 2,
+      "PENDING_ORGAN_AND_CONDITION_REVIEW": 491,
+      "UNVERIFIED_PROVISIONAL": 8881
+    },
+    "by_organ": {
+      "UNKNOWN": 12157
+    },
+    "by_split_and_eligibility": {
+      "test": {
+        "EXCLUDED_DUPLICATE": 25,
+        "INELIGIBLE_CANONICAL_DEPENDENCY": 2,
+        "INELIGIBLE_UNRESOLVED_CONFLICT": 75,
+        "INELIGIBLE_WATERMARK_LICENSE_PENDING": 1,
+        "PENDING_HUMAN_REVIEW": 74,
+        "PENDING_REVIEW_TRACK_B_CANDIDATE": 48,
+        "PROVISIONAL_LEAF_CANDIDATE_UNVERIFIED": 945
+      },
+      "train": {
+        "EXCLUDED_DUPLICATE": 1394,
+        "INELIGIBLE_CANONICAL_DEPENDENCY": 112,
+        "INELIGIBLE_UNRESOLVED_CONFLICT": 570,
+        "INELIGIBLE_WATERMARK_LICENSE_PENDING": 1,
+        "PENDING_HUMAN_REVIEW": 320,
+        "PENDING_REVIEW_TRACK_B_CANDIDATE": 393,
+        "PROVISIONAL_LEAF_CANDIDATE_UNVERIFIED": 7019
+      },
+      "val": {
+        "EXCLUDED_DUPLICATE": 58,
+        "INELIGIBLE_CANONICAL_DEPENDENCY": 4,
+        "INELIGIBLE_UNRESOLVED_CONFLICT": 67,
+        "PENDING_HUMAN_REVIEW": 82,
+        "PENDING_REVIEW_TRACK_B_CANDIDATE": 50,
+        "PROVISIONAL_LEAF_CANDIDATE_UNVERIFIED": 917
+      }
+    },
+    "by_class_and_eligibility": {
+      "aculus_olearius": {
+        "EXCLUDED_DUPLICATE": 170,
+        "INELIGIBLE_CANONICAL_DEPENDENCY": 6,
+        "INELIGIBLE_UNRESOLVED_CONFLICT": 13,
+        "PENDING_HUMAN_REVIEW": 46,
+        "PROVISIONAL_LEAF_CANDIDATE_UNVERIFIED": 1858
+      },
+      "antracnosis": {
+        "PENDING_REVIEW_TRACK_B_CANDIDATE": 248
+      },
+      "cochinilla_tizne": {
+        "INELIGIBLE_UNRESOLVED_CONFLICT": 268,
+        "PENDING_HUMAN_REVIEW": 82,
+        "PROVISIONAL_LEAF_CANDIDATE_UNVERIFIED": 1101
+      },
+      "deficiencia_nutricional": {
+        "PENDING_HUMAN_REVIEW": 31,
+        "PROVISIONAL_LEAF_CANDIDATE_UNVERIFIED": 222
+      },
+      "fumagina": {
+        "PENDING_HUMAN_REVIEW": 33,
+        "PROVISIONAL_LEAF_CANDIDATE_UNVERIFIED": 204
+      },
+      "repilo": {
+        "EXCLUDED_DUPLICATE": 770,
+        "INELIGIBLE_CANONICAL_DEPENDENCY": 37,
+        "INELIGIBLE_UNRESOLVED_CONFLICT": 9,
+        "PENDING_HUMAN_REVIEW": 89,
+        "PROVISIONAL_LEAF_CANDIDATE_UNVERIFIED": 2561
+      },
+      "sano": {
+        "EXCLUDED_DUPLICATE": 537,
+        "INELIGIBLE_CANONICAL_DEPENDENCY": 69,
+        "INELIGIBLE_UNRESOLVED_CONFLICT": 421,
+        "PENDING_HUMAN_REVIEW": 195,
+        "PROVISIONAL_LEAF_CANDIDATE_UNVERIFIED": 2686
+      },
+      "tuberculosis": {
+        "INELIGIBLE_CANONICAL_DEPENDENCY": 6,
+        "INELIGIBLE_UNRESOLVED_CONFLICT": 1,
+        "INELIGIBLE_WATERMARK_LICENSE_PENDING": 2,
+        "PENDING_REVIEW_TRACK_B_CANDIDATE": 243
+      },
+      "virosis": {
+        "PROVISIONAL_LEAF_CANDIDATE_UNVERIFIED": 249
+      }
+    },
+    "leakage_check": {
+      "residual_mono_class_cross_split_clusters": 0,
+      "residual_cross_class_cross_split_clusters_in_active_pool": 0
+    },
+    "shortcut_exposure": {
+      "candidate_or_pending_images": 9848,
+      "native_224x224_count": 739,
+      "rgba_panoramic_count": 321,
+      "by_original_label": {
+        "aculus_olearius": 1904,
+        "antracnosis": 248,
+        "cochinilla_tizne": 1183,
+        "deficiencia_nutricional": 253,
+        "fumagina": 237,
+        "repilo": 2650,
+        "sano": 2881,
+        "tuberculosis": 243,
+        "virosis": 249
+      },
+      "by_split": {
+        "test": 1067,
+        "train": 7732,
+        "val": 1049
+      }
+    }
+  },
+  "outputs": {
+    "track_a_manifest": "E:\\agr1812\\AgriSmartAI\\data\\processed\\olive_leaf_v1\\olive_leaf_manifest.csv",
+    "track_b_manifest": "E:\\agr1812\\AgriSmartAI\\data\\processed\\olive_tree_health_v1\\olive_tree_health_manifest.csv",
+    "review_extension": "E:\\agr1812\\AgriSmartAI\\reports\\curation\\dual_track_review_extension.csv"
+  }
+}

@@ -1,0 +1,11 @@
+services:
+  agrismart-api:
+    build: .
+    container_name: agrismart-ai
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - ./models:/app/models:ro
+    environment:
+      - AGRISMART_CHECKPOINT_PATH=/app/models/benchmark_olive_leaf_effnet_b0/best_model.pt
+    restart: unless-stopped

@@ -1,0 +1,161 @@
+{
+  "arithmetic_checks": {
+    "pairs_total_eq_3466": true,
+    "pairs_partition_sum": true,
+    "clusters_total_eq_1831": true,
+    "mono_plus_cross_eq_total": true,
+    "mono_expected_excl_eq_1595": true,
+    "decisions_total_eq_12157": true,
+    "manifest_plus_excl_eq_12157": true,
+    "venn_lbl_reconciliation": true,
+    "residual_mono_class_cross_split_eq_0": true,
+    "all_exclusions_have_canonical": true,
+    "all_exclusions_have_reason": true,
+    "dataset_still_unfinalized": true
+  },
+  "all_checks_passed": true,
+  "pair_counts": {
+    "total": 3466,
+    "cross_split_total": 1140,
+    "cross_class_total": 1007,
+    "both_cross_split_and_cross_class": 341,
+    "cross_split_mono_class_only": 799,
+    "intra_split_cross_class_only": 666,
+    "intra_split_mono_class": 1660
+  },
+  "cluster_counts": {
+    "total_confirmed_clusters": 1831,
+    "mono_class_total": 1563,
+    "mono_class_cross_split": 522,
+    "mono_class_intra_split": 1041,
+    "mono_class_member_images": 3158,
+    "mono_class_exclusions": 1595,
+    "cross_class_total": 268,
+    "cross_class_cross_split": 121,
+    "cross_class_intra_split": 147,
+    "cross_class_member_images": 712,
+    "cross_class_size_distribution": {
+      "2": 109,
+      "3": 143,
+      "4": 15,
+      "5": 1
+    }
+  },
+  "reconciliation_label_review_vs_pending": {
+    "label_review_candidates_count": 1560,
+    "pending_manual_review_count": 1681,
+    "exclusions_count": 1595,
+    "keep_count": 8881,
+    "in_label_review_but_excluded_count": 70,
+    "in_label_review_but_excluded_by_class": {
+      "aculus_olearius": 3,
+      "repilo": 19,
+      "sano": 42,
+      "tuberculosis": 6
+    },
+    "in_label_review_but_excluded_paths_sample": [
+      "EnfermedadesHoja_v1.0/dataset/train/aculus_olearius/6aabacfe7f8154b22e70fc6b.jpg",
+      "EnfermedadesHoja_v1.0/dataset/train/aculus_olearius/6aabacfe7f8154b22e70fcda.jpg",
+      "EnfermedadesHoja_v1.0/dataset/train/aculus_olearius/6aabacfe7f8154b22e70fcf4.jpg",
+      "EnfermedadesHoja_v1.0/dataset/train/repilo/6aabacfc7f8154b22e70d2e5.jpg",
+      "EnfermedadesHoja_v1.0/dataset/train/repilo/6aabacfe7f8154b22e70fd93.jpg",
+      "EnfermedadesHoja_v1.0/dataset/train/repilo/6aabacfe7f8154b22e70fdc0.jpg",
+      "EnfermedadesHoja_v1.0/dataset/train/repilo/6aabacfe7f8154b22e70fe91.jpg",
+      "EnfermedadesHoja_v1.0/dataset/train/repilo/6aabacfe7f8154b22e7100ac.jpg",
+      "EnfermedadesHoja_v1.0/dataset/train/repilo/6aabacfe7f8154b22e7100ad.jpg",
+      "EnfermedadesHoja_v1.0/dataset/train/repilo/6aabacfe7f8154b22e710177.jpg",
+      "EnfermedadesHoja_v1.0/dataset/train/repilo/6aabacfe7f8154b22e71018d.jpg",
+      "EnfermedadesHoja_v1.0/dataset/train/repilo/6aabacfe7f8154b22e710219.jpg",
+      "EnfermedadesHoja_v1.0/dataset/train/repilo/6aabacff7f8154b22e710d2b.jpg",
+      "EnfermedadesHoja_v1.0/dataset/train/repilo/6aabad007f8154b22e710eb0.jpg",
+      "EnfermedadesHoja_v1.0/dataset/train/repilo/6aabad007f8154b22e710eb1.jpg"
+    ],
+    "in_pending_but_not_label_review_count": 191,
+    "in_pending_but_not_label_review_reasons": {
+      "cross_split_visually_similar_candidate": 190,
+      "confirmed_cross_class_duplicate_cluster": 1
+    }
+  },
+  "borderline_cross_class_threshold_gap": {
+    "cross_class_visually_similar_total_pairs": 394,
+    "borderline_rgb_corr_lt_085_pairs": 116,
+    "borderline_unique_images": 166,
+    "borderline_phase4_decisions": {
+      "NEEDS_MANUAL_REVIEW": 69,
+      "KEEP": 68,
+      "EXCLUDE": 29
+    }
+  },
+  "canonical_selection_audit": {
+    "priority_rule": "test > val > train, then max(width*height), then lexicographic path",
+    "mono_class_cross_split_canonical_kept_by_split": {
+      "test": 280,
+      "val": 242
+    },
+    "excluded_by_split": {
+      "test": 27,
+      "train": 1506,
+      "val": 62
+    },
+    "canonical_decision_status_for_all_exclusions": {
+      "KEEP": 1477,
+      "NEEDS_MANUAL_REVIEW": 118
+    },
+    "cascade_risk_exclusions_pointing_to_needs_manual_review_canonical": 118,
+    "residual_confirmed_mono_class_cross_split_clusters": 0,
+    "non_clique_transitive_clusters_count": 2,
+    "non_clique_transitive_clusters": [
+      {
+        "cluster_id": "CLU_0001",
+        "cluster_size": 5,
+        "is_cross_class": true,
+        "classes": "cochinilla_tizne;sano",
+        "splits": "train;val",
+        "non_confirmed_edges": [
+          {
+            "a": "EnfermedadesHoja_v1.0/dataset/train/cochinilla_tizne/6aabad047f8154b22e716d09.jpg",
+            "b": "EnfermedadesHoja_v1.0/dataset/val/sano/6aabad037f8154b22e716033.jpg",
+            "edge_category": "visually_similar_needs_review"
+          },
+          {
+            "a": "EnfermedadesHoja_v1.0/dataset/train/cochinilla_tizne/6aabad047f8154b22e716d09.jpg",
+            "b": "EnfermedadesHoja_v1.0/dataset/train/sano/6aabacff7f8154b22e71058e.jpg",
+            "edge_category": "visually_similar_needs_review"
+          }
+        ]
+      },
+      {
+        "cluster_id": "CLU_0055",
+        "cluster_size": 3,
+        "is_cross_class": true,
+        "classes": "cochinilla_tizne;sano",
+        "splits": "test;train;val",
+        "non_confirmed_edges": [
+          {
+            "a": "EnfermedadesHoja_v1.0/dataset/test/sano/6aabad007f8154b22e71102e.jpg",
+            "b": "EnfermedadesHoja_v1.0/dataset/train/cochinilla_tizne/6aabad047f8154b22e716f4d.jpg",
+            "edge_category": "not_in_candidates"
+          }
+        ]
+      }
+    ]
+  },
+  "curation_summary_matches_csv": {
+    "summary_keep": 8881,
+    "csv_keep": 8881,
+    "summary_exclude": 1595,
+    "csv_exclude": 1595,
+    "summary_pending": 1681,
+    "csv_pending": 1681
+  },
+  "identified_discrepancies_and_risks": [
+    "341 pairs are counted in both cross-split (1,140) and cross-class (1,007) totals.",
+    "121 cross-class conflict clusters ALSO span multiple splits and remain retained in dataset_manifest.csv pending human review (Phase 4 reported only the 522 mono-class cross-split clusters).",
+    "70 images listed in label_review_candidates.csv (proposed NEEDS_MANUAL_REVIEW) were marked EXCLUDE in curation_decisions.csv due to mono-class duplicate canonical precedence (sano:42, repilo:19, tuberculosis:6, aculus_olearius:3).",
+    "191 images in pending_manual_review.csv are absent from label_review_candidates.csv (190 mono-class cross-split visually_similar + 1 transitive member test/sano/6aabad007f8154b22e71102e.jpg in CLU_0055).",
+    "116 cross-class visually_similar_needs_review pairs (rgb_corr < 0.85; 166 unique images: 68 KEEP, 69 NEEDS_MANUAL_REVIEW, 29 EXCLUDE) fell below label_review_candidates.csv's rgb_corr >= 0.85 filter.",
+    "2 clusters (CLU_0001 size 5, CLU_0055 size 3) are formed via transitive Union-Find chaining; both are cross-class and retained for manual review (zero automatic exclusions caused by chaining).",
+    "118 EXCLUDE rows point to a canonical image whose own status is NEEDS_MANUAL_REVIEW (cascade review dependency).",
+    "curation_decisions.csv lacks a dedicated cluster_id column on canonical KEEP and NEEDS_MANUAL_REVIEW rows (resolved in manual_review_decisions.csv)."
+  ]
+}

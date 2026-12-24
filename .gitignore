@@ -1,0 +1,74 @@
+# Environnement virtuel Python
+.venv/
+venv/
+ENV/
+
+# Caches Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Variables d'environnement locales et secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+key.properties
+*.aab
+*.apk
+secrets/
+*credentials*.json
+
+# Données et archives de datasets (conserver les .gitkeep)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/external/*
+!data/external/.gitkeep
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Poids et artefacts de modèles (conserver les .gitkeep)
+models/*
+!models/.gitkeep
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.bin
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+
+# Journaux d'exécution
+logs/*
+!logs/.gitkeep
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Éditeurs & OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,55 @@
+{
+  "architecture": "efficientnet_b0",
+  "export_format": "onnx_single_file",
+  "input_name": "input",
+  "output_name": "logits",
+  "input_shape": [
+    1,
+    3,
+    224,
+    224
+  ],
+  "target_size": [
+    224,
+    224
+  ],
+  "imagenet_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "imagenet_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "rgba_background_rgb": [
+    124,
+    116,
+    104
+  ],
+  "confidence_threshold": 0.6,
+  "class_names": [
+    "aculus_olearius",
+    "cochinilla_tizne",
+    "deficiencia_nutricional",
+    "fumagina",
+    "repilo",
+    "sano",
+    "virosis"
+  ],
+  "class_labels_fr": {
+    "aculus_olearius": "Acarien de l'olivier (Aculus olearius)",
+    "cochinilla_tizne": "Cochenille / Fumagine (Cochinilla tizne)",
+    "deficiencia_nutricional": "Carence nutritionnelle",
+    "fumagina": "Fumagine (noircissement)",
+    "repilo": "Œil de paon (Repilo)",
+    "sano": "Feuille saine",
+    "virosis": "Virose"
+  },
+  "dataset_state": "PROVISIONAL_BENCHMARK_ONLY",
+  "is_finalized": false,
+  "parity_max_abs_diff": 0.01068878,
+  "model_file": "agrismart_olive_leaf.onnx",
+  "model_size_mb": 15.82
+}

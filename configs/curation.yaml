@@ -1,0 +1,44 @@
+# Configuration de curation des données — AgriSmart AI Phase 4
+project_root: "."
+
+paths:
+  raw_root: "data/raw/uma_olive_leaf"
+  eda_features_csv: "reports/eda/classification_image_features.csv"
+  near_duplicates_csv: "reports/eda/near_duplicates_candidates.csv"
+  curation_report_dir: "reports/curation"
+  near_duplicate_review_dir: "reports/curation/near_duplicate_review"
+  label_review_dir: "reports/curation/label_review"
+  processed_dataset_dir: "data/processed/olive_leaf_v1"
+
+similarity_thresholds:
+  compare_size: [128, 128]
+  confirmed_duplicate_max_mae: 3.5
+  confirmed_duplicate_min_rgb_corr: 0.995
+  confirmed_duplicate_min_grad_corr: 0.980
+  transformed_duplicate_min_rgb_corr: 0.985
+  transformed_duplicate_min_grad_corr: 0.950
+  visually_similar_min_rgb_corr: 0.800
+  visually_similar_min_grad_corr: 0.700
+  cross_class_review_min_rgb_corr: 0.850
+
+shortcut_thresholds:
+  black_corner_fraction: 0.05
+  black_pixel_max_rgb: 18
+  black_corner_min_ratio: 0.50
+  very_dark_brightness_lt: 45.0
+
+deduplication_policy:
+  # Priorité stricte de conservation canonique (sans déplacer d'image entre splits).
+  split_priority: ["test", "val", "train"]
+  # Les exclusions automatiques ne s'appliquent qu'aux clusters confirmés strictement mono-classe.
+  auto_exclude_mono_class_confirmed_duplicates: true
+  auto_exclude_cross_class_conflicts: false
+  auto_reclassify: false
+
+label_review_policy:
+  flag_all_antracnosis: true
+  flag_all_tuberculosis: true
+  flag_dark_outliers: true
+  flag_cross_class_min_rgb_corr: 0.850
+
+seed: 42

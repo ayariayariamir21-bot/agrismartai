@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#166534">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="AgriSmart AI">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" type="image/svg+xml" href="/static/icons/icon.svg">
+  <title>AgriSmart AI — Diagnostic des maladies de l'olivier</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2C7 7 4 11 4 15a8 8 0 0 0 16 0c0-4-3-8-8-13z"/>
+          <path d="M12 22V10"/>
+        </svg>
+        <div>
+          <h1>AgriSmart AI</h1>
+          <p class="subtitle">Diagnostic local des maladies foliaires de l'olivier • EfficientNet-B0 (CPU)</p>
+        </div>
+      </div>
+      <div id="status-badge" class="status-pill status-loading">Vérification…</div>
+    </header>
+
+    <div id="provisional-banner" class="banner banner-amber hidden">
+      <strong>Mode Benchmark Provisoire :</strong> ce modèle (<code>PROVISIONAL_BENCHMARK_ONLY</code>) n'a pas encore reçu de validation clinique humaine finale. Utilisez les prédictions à titre indicatif uniquement.
+    </div>
+
+    <main class="grid">
+      <section class="card">
+        <h2>1. Importer une image de feuille</h2>
+        <div id="dropzone" class="dropzone" tabindex="0">
+          <input type="file" id="file-input" accept="image/png,image/jpeg,image/webp,image/bmp" hidden>
+          <input type="file" id="camera-input" accept="image/*" capture="environment" hidden>
+          <div id="dropzone-prompt">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="upload-icon">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="17 8 12 3 7 8"/>
+              <line x1="12" y1="3" x2="12" y2="15"/>
+            </svg>
+            <p><strong>Glissez-déposez une image ici</strong></p>
+            <p class="muted">ou cliquez pour choisir un fichier (PNG, JPEG, WEBP, BMP — max 10 Mo)</p>
+          </div>
+          <img id="preview-img" class="preview-img hidden" alt="Aperçu de l'image">
+        </div>
+
+        <label class="explain-toggle">
+          <input type="checkbox" id="chk-explain" checked>
+          Générer la carte thermique Grad-CAM (zone d'attention)
+        </label>
+
+        <div class="actions">
+          <button type="button" id="btn-camera" class="btn btn-secondary">📷 Prendre une photo</button>
+          <button id="btn-analyze" class="btn btn-primary" disabled>Analyser la feuille</button>
+          <button id="btn-clear" class="btn btn-secondary hidden">Réinitialiser</button>
+        </div>
+        <div id="error-box" class="banner banner-red hidden"></div>
+      </section>
+
+      <section class="card">
+        <h2>2. Résultat du diagnostic</h2>
+        <div id="result-empty" class="empty-state">
+          Importez une image puis cliquez sur <strong>Analyser la feuille</strong> pour obtenir la prédiction et les probabilités par classe.
+        </div>
+
+        <div id="result-content" class="hidden">
+          <div class="result-head">
+            <div>
+              <div class="muted small">Classe prédite</div>
+              <div id="pred-label-fr" class="pred-title">—</div>
+              <code id="pred-class" class="pred-code">—</code>
+            </div>
+            <div class="conf-box">
+              <div class="muted small">Confiance</div>
+              <div id="pred-conf" class="conf-value">—</div>
+              <div id="pred-latency" class="muted small">— ms</div>
+            </div>
+          </div>
+
+          <div id="uncertainty-banner" class="banner banner-amber hidden" style="margin-top:12px;"></div>
+
+          <div id="heatmap-box" class="heatmap-box hidden">
+            <h3>Carte d'attention Grad-CAM</h3>
+            <img id="heatmap-img" alt="Carte thermique Grad-CAM">
+            <p class="muted small">Les zones rouges/jaunes ont le plus influencé la prédiction du modèle.</p>
+          </div>
+
+          <h3>Distribution des probabilités</h3>
+          <div id="prob-bars" class="prob-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <section class="card model-card">
+      <h2>Informations du modèle actif</h2>
+      <div id="model-info-grid" class="info-grid">
+        <div class="info-item"><span class="muted">Chargement…</span></div>
+      </div>
+    </section>
+  </div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

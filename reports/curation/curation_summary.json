@@ -1,0 +1,116 @@
+{
+  "pair_analysis": {
+    "total_candidate_pairs": 3466,
+    "by_category": {
+      "confirmed_resized_or_reencoded_duplicate": 1806,
+      "visually_similar_needs_review": 892,
+      "confirmed_transformed_duplicate": 456,
+      "false_positive_similarity": 312
+    },
+    "cross_split_by_category": {
+      "confirmed_resized_or_reencoded_duplicate": 594,
+      "visually_similar_needs_review": 280,
+      "confirmed_transformed_duplicate": 161,
+      "false_positive_similarity": 105
+    },
+    "cross_class_by_category": {
+      "confirmed_transformed_duplicate": 436,
+      "visually_similar_needs_review": 394,
+      "false_positive_similarity": 172,
+      "confirmed_resized_or_reencoded_duplicate": 5
+    }
+  },
+  "clusters": {
+    "total_confirmed_clusters": 1831,
+    "mono_class_cross_split_clusters": 522,
+    "cross_class_conflict_clusters": 268,
+    "residual_confirmed_mono_class_cross_split_clusters": 0
+  },
+  "shortcuts": {
+    "exact_224x224_total": 739,
+    "rgba_panoramic_total": 321,
+    "rgba_with_non_white_hidden_rgb_under_alpha0": 321,
+    "images_with_black_padding_corners": 1865,
+    "black_corners_pct": 15.34,
+    "black_corners_by_class": {
+      "aculus_olearius": 442,
+      "antracnosis": 55,
+      "cochinilla_tizne": 402,
+      "deficiencia_nutricional": 0,
+      "fumagina": 0,
+      "repilo": 566,
+      "sano": 349,
+      "tuberculosis": 51,
+      "virosis": 0
+    },
+    "black_corners_by_source": {
+      "Olive Leaf Disease (Edincik)": 0,
+      "Olive Leaf Disease — Clean Unified Dataset": 1422,
+      "Olive Leaf Image Dataset": 0,
+      "Olive's Leaf Diseases (Roboflow)": 443
+    }
+  },
+  "label_review": {
+    "total_candidates": 1560,
+    "by_class": {
+      "aculus_olearius": 47,
+      "antracnosis": 248,
+      "cochinilla_tizne": 329,
+      "deficiencia_nutricional": 12,
+      "fumagina": 17,
+      "repilo": 81,
+      "sano": 574,
+      "tuberculosis": 252
+    },
+    "by_confidence": {
+      "HIGH": 1210,
+      "MEDIUM": 350
+    }
+  },
+  "decisions": {
+    "KEEP": 8881,
+    "NEEDS_MANUAL_REVIEW": 1681,
+    "EXCLUDE": 1595
+  },
+  "dataset_state": {
+    "dataset_version": "olive_leaf_v1",
+    "finalized": false,
+    "status": "PENDING_MANUAL_REVIEW",
+    "note": "Provisional manifests only. No preprocessed images have been copied/exported yet. Uncertain samples (NEEDS_MANUAL_REVIEW) are retained until human/agronomic sign-off.",
+    "total_original_classification_images": 12157,
+    "retained_in_provisional_manifest": 10562,
+    "excluded_mono_class_confirmed_duplicates": 1595,
+    "pending_manual_review_count": 1681,
+    "reclassify_count": 0,
+    "residual_confirmed_mono_class_cross_split_clusters": 0,
+    "original_split_assignments_preserved": true,
+    "raw_data_modified": false,
+    "retained_by_split": {
+      "test": 1143,
+      "train": 8303,
+      "val": 1116
+    },
+    "retained_by_class": {
+      "aculus_olearius": 1917,
+      "antracnosis": 248,
+      "cochinilla_tizne": 1451,
+      "deficiencia_nutricional": 253,
+      "fumagina": 237,
+      "repilo": 2659,
+      "sano": 3302,
+      "tuberculosis": 246,
+      "virosis": 249
+    },
+    "excluded_by_split": {
+      "test": 27,
+      "train": 1506,
+      "val": 62
+    },
+    "excluded_by_class": {
+      "aculus_olearius": 176,
+      "repilo": 807,
+      "sano": 606,
+      "tuberculosis": 6
+    }
+  }
+}

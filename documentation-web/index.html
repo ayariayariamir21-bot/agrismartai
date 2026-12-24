@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Documentation Portal — AgriSmart AI</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="reading-progress" class="reading-progress"></div>
+
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="menu-toggle" class="icon-btn mobile-only" aria-label="Ouvrir le menu">☰</button>
+      <a href="#home" class="brand">
+        <svg class="brand-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2C7 7 4 11 4 15a8 8 0 0 0 16 0c0-4-3-8-8-13z"/>
+          <path d="M12 22V10"/>
+        </svg>
+        <div>
+          <span class="brand-title">Project Documentation Portal</span>
+          <span class="brand-sub">AgriSmart AI • v1.0.0</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="topbar-center">
+      <div class="search-wrap">
+        <input type="search" id="search-input" placeholder="Rechercher dans le rapport… (touche /)" autocomplete="off">
+        <div id="search-results" class="search-results hidden"></div>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <button id="btn-print" class="icon-btn" title="Imprimer / Exporter PDF">Imprimer</button>
+      <button id="btn-theme" class="icon-btn" title="Basculer mode sombre / clair">Mode sombre</button>
+    </div>
+  </header>
+
+  <div class="portal-layout">
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <a href="#home" class="sidebar-home-link">Accueil du portail</a>
+      </div>
+      <nav id="sidebar-nav" class="sidebar-nav" aria-label="Navigation du rapport"></nav>
+    </aside>
+
+    <div id="sidebar-backdrop" class="sidebar-backdrop hidden"></div>
+
+    <main class="main-content">
+      <article id="doc-content" class="doc-article"></article>
+      <nav id="prev-next-nav" class="prev-next-nav"></nav>
+    </main>
+
+    <aside class="toc-panel">
+      <div class="toc-title">Sur cette page</div>
+      <nav id="toc-nav" class="toc-nav"></nav>
+    </aside>
+  </div>
+
+  <button id="btn-top" class="back-to-top hidden" title="Retour en haut">↑</button>
+
+  <script src="js/report-data.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" defer></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

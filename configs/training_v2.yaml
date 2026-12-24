@@ -1,0 +1,21 @@
+# Configuration d'entraînement EfficientNet-B0 V2 (terrain + fine-tuning profond) — Phase 5 T5.1
+track: "olive_leaf"
+epochs: 8
+warmup_epochs: 1
+batch_size: 32
+learning_rate: 0.0005
+backbone_lr: 0.00008
+weight_decay: 0.00015
+label_smoothing: 0.05
+loss_weighting_scheme: "sqrt_inv"
+effective_num_beta: 0.999
+use_weighted_sampler: false
+early_stopping_patience: 4
+monitor_metric: "macro_f1"
+seed: 2026
+num_workers: 0
+cpu_threads: 4
+pretrained: true
+dropout: 0.2
+unfreeze_last_n_blocks: 4
+allow_provisional_benchmark: true

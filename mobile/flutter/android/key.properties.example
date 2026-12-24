@@ -1,0 +1,6 @@
+# Copiez ce fichier vers `mobile/flutter/android/key.properties` (ignoré par Git)
+# ou exécutez `scripts\generate_android_keystore.ps1` pour le générer automatiquement.
+storePassword=CHANGE_ME_STRONG_PASSWORD
+keyPassword=CHANGE_ME_STRONG_PASSWORD
+keyAlias=agrismart-upload
+storeFile=upload-keystore.jks

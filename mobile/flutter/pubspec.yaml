@@ -1,0 +1,27 @@
+name: agrismart_mobile
+description: Application mobile Flutter autonome (hors-ligne ONNX) pour le diagnostic des maladies de l'olivier (AgriSmart AI).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_onnxruntime: ^1.5.1
+  http: ^1.2.2
+  image: ^4.3.0
+  image_picker: ^1.1.2
+  shared_preferences: ^2.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/models/agrismart_olive_leaf.onnx
+    - assets/models/model_metadata.json

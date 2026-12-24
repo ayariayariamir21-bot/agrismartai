@@ -1,0 +1,8 @@
+relative_path,file_extension,category,reason
+EnfermedadesHoja_v1.0/README.md,.md,documentation_or_annotation,Non-image documentation/annotation/report file bundled in archive
+EnfermedadesHoja_v1.0/SOURCES.md,.md,documentation_or_annotation,Non-image documentation/annotation/report file bundled in archive
+EnfermedadesHoja_v1.0/annotations/labels.csv,.csv,documentation_or_annotation,Non-image documentation/annotation/report file bundled in archive
+EnfermedadesHoja_v1.0/detection/test/labels.json,.json,documentation_or_annotation,Non-image documentation/annotation/report file bundled in archive
+EnfermedadesHoja_v1.0/detection/train/labels.json,.json,documentation_or_annotation,Non-image documentation/annotation/report file bundled in archive
+EnfermedadesHoja_v1.0/detection/val/labels.json,.json,documentation_or_annotation,Non-image documentation/annotation/report file bundled in archive
+EnfermedadesHoja_v1.0/preprocess/report.html,.html,documentation_or_annotation,Non-image documentation/annotation/report file bundled in archive

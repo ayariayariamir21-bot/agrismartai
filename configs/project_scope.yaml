@@ -1,0 +1,73 @@
+# Configuration officielle des deux pistes de dataset — AgriSmart AI Phase 4C
+version: "1.0"
+status: "PROVISIONAL_PENDING_HUMAN_REVIEW"
+finalized: false
+
+paths:
+  raw_root: "data/raw/uma_olive_leaf"
+  curation_decisions_csv: "reports/curation/curation_decisions.csv"
+  duplicate_clusters_csv: "reports/curation/near_duplicate_review/duplicate_clusters.csv"
+  manual_review_decisions_csv: "reports/curation/manual_review_decisions.csv"
+  exclusions_manifest_csv: "data/processed/olive_leaf_v1/exclusions_manifest.csv"
+  dual_track_review_extension_csv: "reports/curation/dual_track_review_extension.csv"
+  dual_track_summary_json: "reports/curation/dual_track_summary.json"
+  track_a_manifest_csv: "data/processed/olive_leaf_v1/olive_leaf_manifest.csv"
+  track_a_state_json: "data/processed/olive_leaf_v1/olive_leaf_state.json"
+  track_b_dir: "data/processed/olive_tree_health_v1"
+  track_b_manifest_csv: "data/processed/olive_tree_health_v1/olive_tree_health_manifest.csv"
+  track_b_state_json: "data/processed/olive_tree_health_v1/olive_tree_health_state.json"
+
+organ_taxonomy:
+  allowed_values:
+    - "LEAF"
+    - "FRUIT"
+    - "BRANCH"
+    - "TRUNK"
+    - "MULTIPLE"
+    - "UNKNOWN"
+  # Contenus non-organes détectés visuellement dans l'audit Phase 4/4B (à exclure après validation humaine)
+  non_organ_content_tags:
+    - "INSECT_OR_LARVA"
+    - "DIAGRAM_OR_SLIDE"
+    - "WATERMARKED"
+    - "IRRELEVANT_OBJECT"
+
+tracks:
+  olive_leaf:
+    track_id: "track_a"
+    purpose: "Diagnostic des maladies foliaires de l'olivier (Olea europaea)"
+    eligible_organs_after_approval: ["LEAF"]
+    excluded_organs_and_content:
+      - "FRUIT"
+      - "BRANCH"
+      - "TRUNK"
+      - "MULTIPLE"
+      - "UNKNOWN"
+      - "INSECT_OR_LARVA"
+      - "DIAGRAM_OR_SLIDE"
+      - "WATERMARKED"
+    non_leaf_candidate_original_labels:
+      - "antracnosis"
+      - "tuberculosis"
+    manifest_path: "data/processed/olive_leaf_v1/olive_leaf_manifest.csv"
+    require_human_approval: true
+    allow_auto_reclassify: false
+
+  olive_tree_health:
+    track_id: "track_b"
+    purpose: "Diagnostic général de l'état de santé de l'olivier (multi-organes)"
+    eligible_organs_after_approval: ["LEAF", "FRUIT", "BRANCH", "TRUNK", "MULTIPLE"]
+    excluded_organs_and_content:
+      - "UNKNOWN"
+      - "INSECT_OR_LARVA"
+      - "DIAGRAM_OR_SLIDE"
+      - "WATERMARKED"
+    manifest_path: "data/processed/olive_tree_health_v1/olive_tree_health_manifest.csv"
+    require_human_approval: true
+    allow_auto_reclassify: false
+
+# Images filigranées connues détectées lors des inspections visuelles Phases 4 / 4B.
+# Restent strictement inéligibles sur les deux pistes jusqu'à vérification juridique.
+flagged_watermarked_images:
+  "EnfermedadesHoja_v1.0/dataset/train/tuberculosis/6aabad027f8154b22e71549a.jpg": "shutterstock"
+  "EnfermedadesHoja_v1.0/dataset/test/tuberculosis/6aabad027f8154b22e7154b1.jpg": "alamy stock photo"

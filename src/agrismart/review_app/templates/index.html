@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgriSmart AI — Interface Locale de Revue Humaine (Phase 4D)</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Barre latérale bleu marine (#0f172a) -->
+    <aside class="sidebar">
+      <div class="brand">
+        <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2C7 7 4 11 4 15a8 8 0 0 0 16 0c0-4-3-8-8-13z"/>
+          <path d="M12 22V10"/>
+        </svg>
+        <div>
+          <div class="brand-title">AgriSmart AI</div>
+          <div class="brand-subtitle">Revue Humaine Locale • 4D</div>
+        </div>
+      </div>
+
+      <div class="local-pill">
+        <span class="dot-green"></span>
+        100 % Local • Brut Lecture Seule
+      </div>
+
+      <nav class="nav-list">
+        <button class="nav-item active" data-section="dashboard">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          <span>Dashboard</span>
+        </button>
+        <button class="nav-item" data-section="group_a">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4m0 4h.01M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/></svg>
+          <span>Groupe A — Conflits</span>
+          <span class="nav-badge badge-red" id="nav-badge-a">—</span>
+        </button>
+        <button class="nav-item" data-section="group_b">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l2 2"/></svg>
+          <span>Groupe B — Antracnosis</span>
+          <span class="nav-badge badge-amber" id="nav-badge-b">—</span>
+        </button>
+        <button class="nav-item" data-section="group_c">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span>Groupe C — Tuberculosis</span>
+          <span class="nav-badge badge-amber" id="nav-badge-c">—</span>
+        </button>
+        <button class="nav-item" data-section="group_d">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span>Groupe D — Autres suspects</span>
+          <span class="nav-badge badge-amber" id="nav-badge-d">—</span>
+        </button>
+        <button class="nav-item" data-section="canonical_dependencies">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          <span>Dépendances canoniques</span>
+          <span class="nav-badge badge-red" id="nav-badge-canon">—</span>
+        </button>
+        <button class="nav-item" data-section="all_images">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+          <span>Toutes les images</span>
+          <span class="nav-badge badge-slate" id="nav-badge-all">—</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div>Stockage : <code>human_review_v2/</code></div>
+        <div>Aucune approbation auto.</div>
+      </div>
+    </aside>
+
+    <!-- Espace de travail principal -->
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <h1 id="page-title">Tableau de bord</h1>
+          <p class="subtitle" id="page-subtitle">Vue temps réel calculée depuis le magasin human_review_v2</p>
+        </div>
+        <div class="topbar-actions">
+          <span id="unsaved-banner" class="unsaved-pill hidden">● Modifications non enregistrées</span>
+          <button id="btn-resume" class="btn btn-secondary hidden">Reprendre la dernière revue</button>
+          <button id="btn-refresh" class="btn btn-secondary">Actualiser</button>
+        </div>
+      </header>
+
+      <div id="toast-area" class="toast-area"></div>
+
+      <!-- SECTION: DASHBOARD -->
+      <section id="view-dashboard" class="view-section">
+        <div class="kpi-grid" id="kpi-grid"></div>
+        <div class="card">
+          <h2>Progression par groupe de revue</h2>
+          <div id="progress-list" class="progress-list"></div>
+        </div>
+      </section>
+
+      <!-- SECTION: GROUPE A (CLUSTERS) -->
+      <section id="view-group-a" class="view-section hidden">
+        <div class="card filter-bar">
+          <input type="text" id="cluster-search" placeholder="Rechercher CLU_XXXX, image_id ou classe...">
+          <select id="cluster-status-filter">
+            <option value="">Tous les statuts</option>
+            <option value="UNRESOLVED">Non résolus</option>
+            <option value="RESOLVED">Résolus</option>
+          </select>
+          <label class="inline-check">
+            <input type="checkbox" id="cluster-cross-split-only"> Inter-splits uniquement
+          </label>
+          <button id="btn-cluster-filter" class="btn btn-primary">Filtrer</button>
+        </div>
+
+        <div class="cluster-layout">
+          <div class="card cluster-list-panel">
+            <div class="panel-header">
+              <strong id="cluster-total-label">Clusters</strong>
+              <div class="pager">
+                <button id="cluster-prev-page" class="btn btn-sm">‹</button>
+                <span id="cluster-page-info">1/1</span>
+                <button id="cluster-next-page" class="btn btn-sm">›</button>
+              </div>
+            </div>
+            <div id="cluster-list" class="cluster-list"></div>
+          </div>
+
+          <div class="card cluster-detail-panel" id="cluster-detail-panel">
+            <div class="empty-state">Sélectionnez un cluster dans la liste pour comparer ses membres côte à côte.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTIONS GRILLE + INSPECTEUR (B, C, D, CANONICAL, ALL) -->
+      <section id="view-images" class="view-section hidden">
+        <div class="card filter-bar" id="image-filters">
+          <input type="text" id="filter-search" placeholder="Recherche filename ou image_id...">
+          <select id="filter-label"><option value="">Toutes classes</option></select>
+          <select id="filter-split">
+            <option value="">Tous splits</option>
+            <option value="train">train</option>
+            <option value="val">val</option>
+            <option value="test">test</option>
+          </select>
+          <select id="filter-source"><option value="">Toutes sources</option></select>
+          <select id="filter-organ">
+            <option value="">Tous organes</option>
+            <option value="UNKNOWN">UNKNOWN</option>
+            <option value="LEAF">LEAF</option>
+            <option value="FRUIT">FRUIT</option>
+            <option value="BRANCH">BRANCH</option>
+            <option value="TRUNK">TRUNK</option>
+            <option value="MULTIPLE">MULTIPLE</option>
+          </select>
+          <select id="filter-status">
+            <option value="">Tous statuts</option>
+            <option value="PENDING">En attente</option>
+            <option value="REVIEWED">Revue enregistrée</option>
+          </select>
+          <select id="filter-decision">
+            <option value="">Toutes décisions</option>
+            <option value="NEEDS_MORE_INFORMATION">NEEDS_MORE_INFORMATION</option>
+            <option value="KEEP">KEEP</option>
+            <option value="EXCLUDE">EXCLUDE</option>
+            <option value="RECLASSIFY">RECLASSIFY</option>
+          </select>
+          <select id="filter-track-a">
+            <option value="">Track A (tous)</option>
+            <option value="PENDING">A: PENDING</option>
+            <option value="APPROVE">A: APPROVE</option>
+            <option value="REJECT">A: REJECT</option>
+          </select>
+          <select id="filter-track-b">
+            <option value="">Track B (tous)</option>
+            <option value="PENDING">B: PENDING</option>
+            <option value="APPROVE">B: APPROVE</option>
+            <option value="REJECT">B: REJECT</option>
+          </select>
+          <select id="filter-subtype" class="hidden"><option value="">Toutes sous-catégories D</option></select>
+          <select id="filter-shortcut">
+            <option value="">Tous raccourcis</option>
+            <option value="224x224">224x224 natif</option>
+            <option value="RGBA">RGBA panoramique</option>
+            <option value="WATERMARK">Filigrane signalé</option>
+          </select>
+          <input type="text" id="filter-cluster" placeholder="CLU_XXXX">
+          <button id="btn-apply-filters" class="btn btn-primary">Filtrer</button>
+          <button id="btn-reset-filters" class="btn btn-secondary">Réinit.</button>
+        </div>
+
+        <div class="workspace-grid">
+          <div class="card grid-panel">
+            <div class="panel-header">
+              <strong id="images-total-label">Images</strong>
+              <div class="pager">
+                <button id="img-prev-page" class="btn btn-sm">‹</button>
+                <span id="img-page-info">1/1</span>
+                <button id="img-next-page" class="btn btn-sm">›</button>
+              </div>
+            </div>
+            <div id="image-grid" class="image-grid"></div>
+          </div>
+
+          <div class="card inspector-panel" id="inspector-panel">
+            <div class="empty-state">Cliquez sur une image pour l'inspecter et saisir votre décision humaine.</div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Modale Plein Écran -->
+  <div id="fullscreen-modal" class="modal hidden">
+    <div class="modal-backdrop" id="modal-close-bg"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <strong id="modal-title">Aperçu haute résolution</strong>
+        <button id="modal-close" class="btn btn-secondary btn-sm">Fermer (Esc)</button>
+      </div>
+      <div id="modal-canvas" class="modal-canvas bg-gray">
+        <img id="modal-img" alt="Aperçu haute résolution">
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

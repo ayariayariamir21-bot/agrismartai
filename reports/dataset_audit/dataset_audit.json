@@ -1,0 +1,439 @@
+{
+  "dataset_name": "UMA EnfermedadesHoja v1.0",
+  "archive": {
+    "archive_path": "E:\\agr1812\\AgriSmartAI\\data\\external\\uma_olive_leaf\\EnfermedadesHoja_v1.0.zip",
+    "archive_size_bytes": 564752905,
+    "sha256": "5e84ae579cf27d5d93191b683973067e9d864325aaaaf997e457c24c7b249fad",
+    "testzip_first_bad_file": null,
+    "integrity_ok": true,
+    "total_entries": 12805,
+    "total_files": 12805,
+    "total_dirs": 0,
+    "total_compressed_bytes": 561900023,
+    "total_uncompressed_bytes": 581112483,
+    "top_level_entries": [
+      "EnfermedadesHoja_v1.0"
+    ],
+    "unsafe_paths": [],
+    "extensions_summary": {
+      ".csv": 1,
+      ".html": 1,
+      ".jpg": 12477,
+      ".json": 3,
+      ".md": 2,
+      ".png": 321
+    }
+  },
+  "ckan_metadata_summary": {
+    "id": "d4846a37-a14c-4392-899c-2caca5b49ecb",
+    "name": "enfermedades-hoja-olivo",
+    "title": "Image dataset for disease detection and diagnosis in olive leaves (Olea europaea)",
+    "license_id": "cc-by",
+    "license_title": "Creative Commons Attribution",
+    "maintainer": "Diego De Pablo",
+    "metadata_created": "2026-09-22T07:47:02.716366",
+    "metadata_modified": "2026-10-01T07:37:18.751740",
+    "declared_resource_size": 564752905
+  },
+  "counts": {
+    "total_files": 12805,
+    "total_valid_images": 12798,
+    "total_classified_images": 12157,
+    "total_images_without_valid_class": 641,
+    "total_corrupted_images": 0,
+    "total_non_image_doc_or_annotation_files": 7,
+    "total_unsupported_files": 0,
+    "empty_directories_count": 0,
+    "unexpected_class_directories_count": 0
+  },
+  "empty_directories": [],
+  "unexpected_class_directories": [],
+  "images_without_valid_class_summary": {
+    "count": 641,
+    "by_task_and_split": {
+      "detection/test": 62,
+      "detection/train": 522,
+      "detection/val": 57
+    },
+    "sample": [
+      {
+        "relative_path": "EnfermedadesHoja_v1.0/detection/test/images/6aabacf87f8154b22e70a0b8.jpg",
+        "task": "detection",
+        "split": "test",
+        "folder_label": "images"
+      },
+      {
+        "relative_path": "EnfermedadesHoja_v1.0/detection/test/images/6aabacf87f8154b22e70a250.jpg",
+        "task": "detection",
+        "split": "test",
+        "folder_label": "images"
+      },
+      {
+        "relative_path": "EnfermedadesHoja_v1.0/detection/test/images/6aabacf87f8154b22e70a45e.jpg",
+        "task": "detection",
+        "split": "test",
+        "folder_label": "images"
+      },
+      {
+        "relative_path": "EnfermedadesHoja_v1.0/detection/test/images/6aabacf87f8154b22e70a467.jpg",
+        "task": "detection",
+        "split": "test",
+        "folder_label": "images"
+      },
+      {
+        "relative_path": "EnfermedadesHoja_v1.0/detection/test/images/6aabacf87f8154b22e70a476.jpg",
+        "task": "detection",
+        "split": "test",
+        "folder_label": "images"
+      },
+      {
+        "relative_path": "EnfermedadesHoja_v1.0/detection/test/images/6aabacf87f8154b22e70a47c.jpg",
+        "task": "detection",
+        "split": "test",
+        "folder_label": "images"
+      },
+      {
+        "relative_path": "EnfermedadesHoja_v1.0/detection/test/images/6aabacf97f8154b22e70a87c.jpg",
+        "task": "detection",
+        "split": "test",
+        "folder_label": "images"
+      },
+      {
+        "relative_path": "EnfermedadesHoja_v1.0/detection/test/images/6aabacf97f8154b22e70a89d.jpg",
+        "task": "detection",
+        "split": "test",
+        "folder_label": "images"
+      },
+      {
+        "relative_path": "EnfermedadesHoja_v1.0/detection/test/images/6aabacf97f8154b22e70ab3d.jpg",
+        "task": "detection",
+        "split": "test",
+        "folder_label": "images"
+      },
+      {
+        "relative_path": "EnfermedadesHoja_v1.0/detection/test/images/6aabacf97f8154b22e70ab42.jpg",
+        "task": "detection",
+        "split": "test",
+        "folder_label": "images"
+      },
+      {
+        "relative_path": "EnfermedadesHoja_v1.0/detection/test/images/6aabacf97f8154b22e70ab52.jpg",
+        "task": "detection",
+        "split": "test",
+        "folder_label": "images"
+      },
+      {
+        "relative_path": "EnfermedadesHoja_v1.0/detection/test/images/6aabacf97f8154b22e70ab5a.jpg",
+        "task": "detection",
+        "split": "test",
+        "folder_label": "images"
+      },
+      {
+        "relative_path": "EnfermedadesHoja_v1.0/detection/test/images/6aabacf97f8154b22e70ab5c.jpg",
+        "task": "detection",
+        "split": "test",
+        "folder_label": "images"
+      },
+      {
+        "relative_path": "EnfermedadesHoja_v1.0/detection/test/images/6aabacf97f8154b22e70ab74.jpg",
+        "task": "detection",
+        "split": "test",
+        "folder_label": "images"
+      },
+      {
+        "relative_path": "EnfermedadesHoja_v1.0/detection/test/images/6aabacf97f8154b22e70acf7.jpg",
+        "task": "detection",
+        "split": "test",
+        "folder_label": "images"
+      }
+    ]
+  },
+  "class_distribution": {
+    "total_classified_images": 12157,
+    "classes_present_count": 9,
+    "classes": [
+      {
+        "class": "sano",
+        "actual_images": 3908,
+        "percentage": 32.15,
+        "published_count": 3908,
+        "diff_vs_published": 0
+      },
+      {
+        "class": "repilo",
+        "actual_images": 3466,
+        "percentage": 28.51,
+        "published_count": 3466,
+        "diff_vs_published": 0
+      },
+      {
+        "class": "aculus_olearius",
+        "actual_images": 2093,
+        "percentage": 17.22,
+        "published_count": 2093,
+        "diff_vs_published": 0
+      },
+      {
+        "class": "cochinilla_tizne",
+        "actual_images": 1451,
+        "percentage": 11.94,
+        "published_count": 1451,
+        "diff_vs_published": 0
+      },
+      {
+        "class": "deficiencia_nutricional",
+        "actual_images": 253,
+        "percentage": 2.08,
+        "published_count": 253,
+        "diff_vs_published": 0
+      },
+      {
+        "class": "tuberculosis",
+        "actual_images": 252,
+        "percentage": 2.07,
+        "published_count": 252,
+        "diff_vs_published": 0
+      },
+      {
+        "class": "virosis",
+        "actual_images": 249,
+        "percentage": 2.05,
+        "published_count": 249,
+        "diff_vs_published": 0
+      },
+      {
+        "class": "antracnosis",
+        "actual_images": 248,
+        "percentage": 2.04,
+        "published_count": 248,
+        "diff_vs_published": 0
+      },
+      {
+        "class": "fumagina",
+        "actual_images": 237,
+        "percentage": 1.95,
+        "published_count": 237,
+        "diff_vs_published": 0
+      }
+    ],
+    "majority_class": {
+      "class": "sano",
+      "actual_images": 3908,
+      "percentage": 32.15,
+      "published_count": 3908,
+      "diff_vs_published": 0
+    },
+    "minority_class": {
+      "class": "fumagina",
+      "actual_images": 237,
+      "percentage": 1.95,
+      "published_count": 237,
+      "diff_vs_published": 0
+    },
+    "imbalance_ratio_max_min": 16.49,
+    "normalized_entropy": 0.7627,
+    "split_totals": {
+      "test": 1170,
+      "train": 9809,
+      "val": 1178
+    },
+    "split_breakdown": {
+      "test": {
+        "aculus_olearius": 207,
+        "antracnosis": 24,
+        "cochinilla_tizne": 146,
+        "deficiencia_nutricional": 25,
+        "fumagina": 19,
+        "repilo": 347,
+        "sano": 355,
+        "tuberculosis": 25,
+        "virosis": 22
+      },
+      "train": {
+        "aculus_olearius": 1675,
+        "antracnosis": 194,
+        "cochinilla_tizne": 1161,
+        "deficiencia_nutricional": 201,
+        "fumagina": 197,
+        "repilo": 2775,
+        "sano": 3196,
+        "tuberculosis": 207,
+        "virosis": 203
+      },
+      "val": {
+        "aculus_olearius": 211,
+        "antracnosis": 30,
+        "cochinilla_tizne": 144,
+        "deficiencia_nutricional": 27,
+        "fumagina": 21,
+        "repilo": 344,
+        "sano": 357,
+        "tuberculosis": 20,
+        "virosis": 24
+      }
+    }
+  },
+  "image_stats": {
+    "width": {
+      "min": 224,
+      "max": 4032,
+      "mean": 686.49,
+      "median": 640.0
+    },
+    "height": {
+      "min": 224,
+      "max": 3024,
+      "mean": 603.78,
+      "median": 640.0
+    },
+    "file_size_bytes": {
+      "min": 2668,
+      "max": 1376518,
+      "mean": 45092.06,
+      "total": 577088154
+    },
+    "formats": {
+      "JPEG": 12477,
+      "PNG": 321
+    },
+    "extensions": {
+      ".jpg": 12477,
+      ".png": 321
+    },
+    "color_modes": {
+      "RGB": 12477,
+      "RGBA": 321
+    },
+    "extension_format_mismatch_count": 0,
+    "extension_format_mismatches_sample": []
+  },
+  "duplicates_summary": {
+    "duplicate_groups_count": 0,
+    "total_images_in_duplicate_groups": 0,
+    "excess_duplicate_images": 0,
+    "cross_class_groups_count": 0,
+    "cross_split_groups_count": 0,
+    "cross_task_groups_count": 0,
+    "groups_summary": []
+  },
+  "corrupted_images": [],
+  "non_image_known_files": [
+    {
+      "relative_path": "EnfermedadesHoja_v1.0/README.md",
+      "file_extension": ".md",
+      "category": "documentation_or_annotation",
+      "reason": "Non-image documentation/annotation/report file bundled in archive"
+    },
+    {
+      "relative_path": "EnfermedadesHoja_v1.0/SOURCES.md",
+      "file_extension": ".md",
+      "category": "documentation_or_annotation",
+      "reason": "Non-image documentation/annotation/report file bundled in archive"
+    },
+    {
+      "relative_path": "EnfermedadesHoja_v1.0/annotations/labels.csv",
+      "file_extension": ".csv",
+      "category": "documentation_or_annotation",
+      "reason": "Non-image documentation/annotation/report file bundled in archive"
+    },
+    {
+      "relative_path": "EnfermedadesHoja_v1.0/detection/test/labels.json",
+      "file_extension": ".json",
+      "category": "documentation_or_annotation",
+      "reason": "Non-image documentation/annotation/report file bundled in archive"
+    },
+    {
+      "relative_path": "EnfermedadesHoja_v1.0/detection/train/labels.json",
+      "file_extension": ".json",
+      "category": "documentation_or_annotation",
+      "reason": "Non-image documentation/annotation/report file bundled in archive"
+    },
+    {
+      "relative_path": "EnfermedadesHoja_v1.0/detection/val/labels.json",
+      "file_extension": ".json",
+      "category": "documentation_or_annotation",
+      "reason": "Non-image documentation/annotation/report file bundled in archive"
+    },
+    {
+      "relative_path": "EnfermedadesHoja_v1.0/preprocess/report.html",
+      "file_extension": ".html",
+      "category": "documentation_or_annotation",
+      "reason": "Non-image documentation/annotation/report file bundled in archive"
+    }
+  ],
+  "unsupported_files": [],
+  "internal_metadata_crosscheck": {
+    "found": true,
+    "labels_csv_rows": 13056,
+    "labels_csv_task_counts": {
+      "detection": 899,
+      "classification": 12157
+    },
+    "labels_csv_detection_disease_counts": {
+      "sano": 899
+    },
+    "labels_csv_source_counts": {
+      "Olive Tree Diseases CV Dataset": 899,
+      "Olive Leaf Image Dataset": 947,
+      "Olive Leaf Disease (Edincik)": 117,
+      "Olive's Leaf Diseases (Roboflow)": 4552,
+      "Olive Leaf Disease — Clean Unified Dataset": 6541
+    },
+    "coco_detection_splits": {
+      "train": {
+        "images_count": 522,
+        "annotations_count": 1881,
+        "categories": [
+          "antracnosis",
+          "cochinilla_tizne",
+          "psila",
+          "repilo",
+          "tuberculosis"
+        ],
+        "license": [
+          {
+            "id": 1,
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "name": "CC BY 4.0"
+          }
+        ]
+      },
+      "val": {
+        "images_count": 57,
+        "annotations_count": 245,
+        "categories": [
+          "antracnosis",
+          "cochinilla_tizne",
+          "psila",
+          "repilo",
+          "tuberculosis"
+        ],
+        "license": [
+          {
+            "id": 1,
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "name": "CC BY 4.0"
+          }
+        ]
+      },
+      "test": {
+        "images_count": 62,
+        "annotations_count": 182,
+        "categories": [
+          "antracnosis",
+          "cochinilla_tizne",
+          "psila",
+          "repilo",
+          "tuberculosis"
+        ],
+        "license": [
+          {
+            "id": 1,
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "name": "CC BY 4.0"
+          }
+        ]
+      }
+    }
+  }
+}

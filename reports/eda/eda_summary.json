@@ -1,0 +1,961 @@
+{
+  "scope": "classification_only_9_classes (detection subset excluded)",
+  "dataset_root": "E:\\agr1812\\AgriSmartAI\\data\\raw\\uma_olive_leaf",
+  "seed": 42,
+  "class_and_splits": {
+    "total_images": 12157,
+    "num_classes": 9,
+    "classes": [
+      {
+        "class": "sano",
+        "count": 3908,
+        "percentage": 32.15,
+        "published_count": 3908
+      },
+      {
+        "class": "repilo",
+        "count": 3466,
+        "percentage": 28.51,
+        "published_count": 3466
+      },
+      {
+        "class": "aculus_olearius",
+        "count": 2093,
+        "percentage": 17.22,
+        "published_count": 2093
+      },
+      {
+        "class": "cochinilla_tizne",
+        "count": 1451,
+        "percentage": 11.94,
+        "published_count": 1451
+      },
+      {
+        "class": "deficiencia_nutricional",
+        "count": 253,
+        "percentage": 2.08,
+        "published_count": 253
+      },
+      {
+        "class": "tuberculosis",
+        "count": 252,
+        "percentage": 2.07,
+        "published_count": 252
+      },
+      {
+        "class": "virosis",
+        "count": 249,
+        "percentage": 2.05,
+        "published_count": 249
+      },
+      {
+        "class": "antracnosis",
+        "count": 248,
+        "percentage": 2.04,
+        "published_count": 248
+      },
+      {
+        "class": "fumagina",
+        "count": 237,
+        "percentage": 1.95,
+        "published_count": 237
+      }
+    ],
+    "majority_class": {
+      "class": "sano",
+      "count": 3908,
+      "percentage": 32.15,
+      "published_count": 3908
+    },
+    "minority_class": {
+      "class": "fumagina",
+      "count": 237,
+      "percentage": 1.95,
+      "published_count": 237
+    },
+    "imbalance_ratio_max_min": 16.49,
+    "split_totals": {
+      "train": 9809,
+      "val": 1178,
+      "test": 1170
+    },
+    "split_percentages": {
+      "train": 80.69,
+      "val": 9.69,
+      "test": 9.62
+    },
+    "class_by_split_counts": {
+      "sano": {
+        "train": 3196,
+        "val": 357,
+        "test": 355
+      },
+      "repilo": {
+        "train": 2775,
+        "val": 344,
+        "test": 347
+      },
+      "aculus_olearius": {
+        "train": 1675,
+        "val": 211,
+        "test": 207
+      },
+      "cochinilla_tizne": {
+        "train": 1161,
+        "val": 144,
+        "test": 146
+      },
+      "deficiencia_nutricional": {
+        "train": 201,
+        "val": 27,
+        "test": 25
+      },
+      "tuberculosis": {
+        "train": 207,
+        "val": 20,
+        "test": 25
+      },
+      "virosis": {
+        "train": 203,
+        "val": 24,
+        "test": 22
+      },
+      "antracnosis": {
+        "train": 194,
+        "val": 30,
+        "test": 24
+      },
+      "fumagina": {
+        "train": 197,
+        "val": 21,
+        "test": 19
+      }
+    },
+    "class_by_split_percentages": {
+      "sano": {
+        "train": 81.78,
+        "val": 9.14,
+        "test": 9.08
+      },
+      "repilo": {
+        "train": 80.06,
+        "val": 9.92,
+        "test": 10.01
+      },
+      "aculus_olearius": {
+        "train": 80.03,
+        "val": 10.08,
+        "test": 9.89
+      },
+      "cochinilla_tizne": {
+        "train": 80.01,
+        "val": 9.92,
+        "test": 10.06
+      },
+      "deficiencia_nutricional": {
+        "train": 79.45,
+        "val": 10.67,
+        "test": 9.88
+      },
+      "tuberculosis": {
+        "train": 82.14,
+        "val": 7.94,
+        "test": 9.92
+      },
+      "virosis": {
+        "train": 81.53,
+        "val": 9.64,
+        "test": 8.84
+      },
+      "antracnosis": {
+        "train": 78.23,
+        "val": 12.1,
+        "test": 9.68
+      },
+      "fumagina": {
+        "train": 83.12,
+        "val": 8.86,
+        "test": 8.02
+      }
+    },
+    "chi2_homogeneity_test": {
+      "chi2": 8.9987,
+      "p_value": 0.913468,
+      "dof": 16,
+      "statistically_homogeneous_at_005": true
+    }
+  },
+  "dimensions_and_formats": {
+    "width_px": {
+      "min": 224,
+      "max": 1920,
+      "mean": 687.78,
+      "median": 640.0,
+      "std": 240.05
+    },
+    "height_px": {
+      "min": 224,
+      "max": 640,
+      "mean": 602.2,
+      "median": 640.0,
+      "std": 98.77
+    },
+    "aspect_ratio": {
+      "min": 1.0,
+      "max": 3.5672,
+      "mean": 1.1495,
+      "median": 1.0
+    },
+    "file_size_bytes": {
+      "min": 2668,
+      "max": 1025742,
+      "mean": 44311.39,
+      "median": 24443.0,
+      "total": 538693566
+    },
+    "top_resolutions": {
+      "640x640": 8108,
+      "800x600": 2989,
+      "224x224": 739,
+      "1920x540": 220,
+      "1912x536": 101
+    },
+    "formats": {
+      "JPEG": 11836,
+      "PNG": 321
+    },
+    "extensions": {
+      ".jpg": 11836,
+      ".png": 321
+    },
+    "color_modes": {
+      "RGB": 11836,
+      "RGBA": 321
+    },
+    "rgba_analysis": {
+      "total_rgba_images": 321,
+      "by_class": {
+        "repilo": 8,
+        "sano": 313
+      },
+      "by_split": {
+        "test": 9,
+        "train": 296,
+        "val": 16
+      },
+      "by_source": {
+        "Olive Leaf Disease (Edincik)": 117,
+        "Olive Leaf Disease — Clean Unified Dataset": 204
+      },
+      "with_actual_transparency_alpha_lt_255": 321,
+      "opaque_rgba_alpha_min_eq_255": 0
+    }
+  },
+  "quality_analysis": {
+    "global_stats": {
+      "brightness_mean": {
+        "min": 12.993,
+        "p1": 106.7437,
+        "p5": 140.2868,
+        "median": 185.349,
+        "mean": 185.6606,
+        "p95": 224.6976,
+        "p99": 234.5869,
+        "max": 246.338,
+        "std": 25.6576
+      },
+      "contrast_std": {
+        "min": 12.457,
+        "p1": 17.2323,
+        "p5": 23.639,
+        "median": 49.232,
+        "mean": 52.0492,
+        "p95": 85.0096,
+        "p99": 96.3157,
+        "max": 109.732,
+        "std": 19.4137
+      },
+      "laplacian_variance": {
+        "min": 3.136,
+        "p1": 6.5456,
+        "p5": 10.2178,
+        "median": 103.305,
+        "mean": 213.3264,
+        "p95": 900.0604,
+        "p99": 1197.4653,
+        "max": 7713.629,
+        "std": 307.34
+      },
+      "tenengrad_sharpness": {
+        "min": 80.327,
+        "p1": 192.6402,
+        "p5": 286.3472,
+        "median": 1596.618,
+        "mean": 2552.963,
+        "p95": 6697.5054,
+        "p99": 13561.0086,
+        "max": 69440.01,
+        "std": 3237.2483
+      },
+      "shannon_entropy": {
+        "min": 0.8856,
+        "p1": 1.9489,
+        "p5": 2.6946,
+        "median": 6.1191,
+        "mean": 5.8397,
+        "p95": 7.3497,
+        "p99": 7.7652,
+        "max": 7.9658,
+        "std": 1.2715
+      },
+      "aspect_ratio": {
+        "min": 1.0,
+        "p1": 1.0,
+        "p5": 1.0,
+        "median": 1.0,
+        "mean": 1.1495,
+        "p95": 1.3333,
+        "p99": 3.5556,
+        "max": 3.5672,
+        "std": 0.4218
+      }
+    },
+    "by_class": {
+      "aculus_olearius": {
+        "brightness_mean_mean": 187.998,
+        "brightness_mean_median": 187.168,
+        "contrast_std_mean": 54.235,
+        "contrast_std_median": 50.046,
+        "laplacian_variance_mean": 234.789,
+        "laplacian_variance_median": 114.971,
+        "tenengrad_sharpness_mean": 2226.618,
+        "tenengrad_sharpness_median": 1280.602,
+        "shannon_entropy_mean": 6.014,
+        "shannon_entropy_median": 6.331
+      },
+      "antracnosis": {
+        "brightness_mean_mean": 141.482,
+        "brightness_mean_median": 140.833,
+        "contrast_std_mean": 66.716,
+        "contrast_std_median": 66.508,
+        "laplacian_variance_mean": 489.725,
+        "laplacian_variance_median": 384.256,
+        "tenengrad_sharpness_mean": 6434.617,
+        "tenengrad_sharpness_median": 5157.459,
+        "shannon_entropy_mean": 7.068,
+        "shannon_entropy_median": 7.432
+      },
+      "cochinilla_tizne": {
+        "brightness_mean_mean": 179.943,
+        "brightness_mean_median": 185.791,
+        "contrast_std_mean": 65.662,
+        "contrast_std_median": 66.239,
+        "laplacian_variance_mean": 471.934,
+        "laplacian_variance_median": 408.153,
+        "tenengrad_sharpness_mean": 4312.902,
+        "tenengrad_sharpness_median": 4001.734,
+        "shannon_entropy_mean": 5.829,
+        "shannon_entropy_median": 6.267
+      },
+      "deficiencia_nutricional": {
+        "brightness_mean_mean": 211.74,
+        "brightness_mean_median": 210.001,
+        "contrast_std_mean": 40.363,
+        "contrast_std_median": 39.82,
+        "laplacian_variance_mean": 167.661,
+        "laplacian_variance_median": 158.686,
+        "tenengrad_sharpness_mean": 4176.657,
+        "tenengrad_sharpness_median": 3940.517,
+        "shannon_entropy_mean": 5.707,
+        "shannon_entropy_median": 5.752
+      },
+      "fumagina": {
+        "brightness_mean_mean": 206.164,
+        "brightness_mean_median": 203.85,
+        "contrast_std_mean": 50.929,
+        "contrast_std_median": 52.329,
+        "laplacian_variance_mean": 261.94,
+        "laplacian_variance_median": 234.571,
+        "tenengrad_sharpness_mean": 5782.251,
+        "tenengrad_sharpness_median": 5590.323,
+        "shannon_entropy_mean": 5.487,
+        "shannon_entropy_median": 5.486
+      },
+      "repilo": {
+        "brightness_mean_mean": 183.946,
+        "brightness_mean_median": 182.462,
+        "contrast_std_mean": 44.524,
+        "contrast_std_median": 37.903,
+        "laplacian_variance_mean": 161.517,
+        "laplacian_variance_median": 40.308,
+        "tenengrad_sharpness_mean": 1647.605,
+        "tenengrad_sharpness_median": 574.435,
+        "shannon_entropy_mean": 5.964,
+        "shannon_entropy_median": 6.156
+      },
+      "sano": {
+        "brightness_mean_mean": 189.789,
+        "brightness_mean_median": 188.469,
+        "contrast_std_mean": 52.59,
+        "contrast_std_median": 49.958,
+        "laplacian_variance_mean": 100.233,
+        "laplacian_variance_median": 87.26,
+        "tenengrad_sharpness_mean": 1510.593,
+        "tenengrad_sharpness_median": 1342.618,
+        "shannon_entropy_mean": 5.501,
+        "shannon_entropy_median": 5.958
+      },
+      "tuberculosis": {
+        "brightness_mean_mean": 125.422,
+        "brightness_mean_median": 122.1,
+        "contrast_std_mean": 61.852,
+        "contrast_std_median": 62.286,
+        "laplacian_variance_mean": 751.542,
+        "laplacian_variance_median": 551.75,
+        "tenengrad_sharpness_mean": 13171.695,
+        "tenengrad_sharpness_median": 9626.214,
+        "shannon_entropy_mean": 7.465,
+        "shannon_entropy_median": 7.559
+      },
+      "virosis": {
+        "brightness_mean_mean": 217.362,
+        "brightness_mean_median": 221.469,
+        "contrast_std_mean": 39.017,
+        "contrast_std_median": 38.271,
+        "laplacian_variance_mean": 202.225,
+        "laplacian_variance_median": 187.489,
+        "tenengrad_sharpness_mean": 4666.27,
+        "tenengrad_sharpness_median": 4373.047,
+        "shannon_entropy_mean": 5.632,
+        "shannon_entropy_median": 5.647
+      }
+    },
+    "heuristic_flags": {
+      "very_dark_lt_45": {
+        "count": 4,
+        "percentage": 0.033,
+        "by_class": {
+          "antracnosis": 3,
+          "tuberculosis": 1
+        },
+        "sample_paths": [
+          "EnfermedadesHoja_v1.0/dataset/train/antracnosis/6aabad027f8154b22e71553e.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/antracnosis/6aabad027f8154b22e715613.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/antracnosis/6aabad027f8154b22e715607.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/tuberculosis/6aabad027f8154b22e715474.jpg"
+        ]
+      },
+      "overexposed_gt_225": {
+        "count": 579,
+        "percentage": 4.763,
+        "by_class": {
+          "aculus_olearius": 44,
+          "antracnosis": 1,
+          "cochinilla_tizne": 76,
+          "deficiencia_nutricional": 73,
+          "fumagina": 32,
+          "repilo": 63,
+          "sano": 222,
+          "virosis": 68
+        },
+        "sample_paths": [
+          "EnfermedadesHoja_v1.0/dataset/train/aculus_olearius/6aabad067f8154b22e718701.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/sano/6aabacff7f8154b22e710a71.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/sano/6aabacff7f8154b22e710a76.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/virosis/6aabad067f8154b22e718aae.jpg",
+          "EnfermedadesHoja_v1.0/dataset/test/deficiencia_nutricional/6aabad027f8154b22e7153a3.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/virosis/6aabad067f8154b22e718920.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/aculus_olearius/6aabad067f8154b22e7185e5.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/sano/6aabacff7f8154b22e710a74.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/sano/6aabacff7f8154b22e710b1e.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/cochinilla_tizne/6aabad047f8154b22e7170a2.jpg"
+        ]
+      },
+      "blurry_laplacian_lt_50": {
+        "count": 4081,
+        "percentage": 33.569,
+        "by_class": {
+          "aculus_olearius": 596,
+          "antracnosis": 12,
+          "cochinilla_tizne": 119,
+          "repilo": 1922,
+          "sano": 1428,
+          "tuberculosis": 4
+        },
+        "sample_paths": [
+          "EnfermedadesHoja_v1.0/dataset/train/sano/6aabad037f8154b22e7164f1.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/sano/6aabacfd7f8154b22e70dd0a.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/sano/6aabad007f8154b22e7110d9.jpg",
+          "EnfermedadesHoja_v1.0/dataset/val/sano/6aabad027f8154b22e71569c.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/sano/6aabad007f8154b22e71107e.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/repilo/6aabad007f8154b22e710f74.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/repilo/6aabacff7f8154b22e710d52.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/sano/6aabacff7f8154b22e710730.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/sano/6aabad007f8154b22e7110dd.jpg",
+          "EnfermedadesHoja_v1.0/dataset/val/sano/6aabad007f8154b22e711112.jpg"
+        ]
+      },
+      "low_contrast_std_lt_25": {
+        "count": 761,
+        "percentage": 6.26,
+        "by_class": {
+          "aculus_olearius": 48,
+          "deficiencia_nutricional": 2,
+          "repilo": 375,
+          "sano": 326,
+          "virosis": 10
+        },
+        "sample_paths": [
+          "EnfermedadesHoja_v1.0/dataset/train/sano/6aabad027f8154b22e71596b.jpg",
+          "EnfermedadesHoja_v1.0/dataset/val/sano/6aabad037f8154b22e71617d.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/sano/6aabacff7f8154b22e710917.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/sano/6aabacff7f8154b22e710476.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/sano/6aabad027f8154b22e7157fb.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/sano/6aabad037f8154b22e715f67.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/sano/6aabacff7f8154b22e710cc8.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/sano/6aabacfc7f8154b22e70d668.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/sano/6aabacfc7f8154b22e70d6d6.jpg",
+          "EnfermedadesHoja_v1.0/dataset/train/sano/6aabacfc7f8154b22e70d7b7.jpg"
+        ]
+      },
+      "extreme_aspect_ratio_lt_06_or_gt_18": {
+        "count": 321,
+        "percentage": 2.64,
+        "by_class": {
+          "repilo": 8,
+          "sano": 313
+        },
+        "sample_paths": [
+          "EnfermedadesHoja_v1.0/dataset/train/repilo/6aabad067f8154b22e718331.png",
+          "EnfermedadesHoja_v1.0/dataset/train/repilo/6aabad067f8154b22e7182be.png",
+          "EnfermedadesHoja_v1.0/dataset/train/repilo/6aabad067f8154b22e7181ba.png",
+          "EnfermedadesHoja_v1.0/dataset/train/repilo/6aabad067f8154b22e7180c3.png",
+          "EnfermedadesHoja_v1.0/dataset/train/repilo/6aabad057f8154b22e717f36.png",
+          "EnfermedadesHoja_v1.0/dataset/train/repilo/6aabad057f8154b22e717ad9.png",
+          "EnfermedadesHoja_v1.0/dataset/train/repilo/6aabad057f8154b22e717939.png",
+          "EnfermedadesHoja_v1.0/dataset/test/sano/6aabad037f8154b22e7165d3.png",
+          "EnfermedadesHoja_v1.0/dataset/test/sano/6aabad037f8154b22e71653e.png",
+          "EnfermedadesHoja_v1.0/dataset/test/sano/6aabad037f8154b22e716312.png"
+        ]
+      }
+    },
+    "percentile_thresholds": {
+      "brightness_p1": 106.744,
+      "brightness_p99": 234.587,
+      "laplacian_p1": 6.546,
+      "contrast_p1": 17.232
+    }
+  },
+  "color_analysis": {
+    "global": {
+      "mean_r": {
+        "mean": 186.893,
+        "std": 24.924,
+        "min": 15.388,
+        "max": 248.949
+      },
+      "mean_g": {
+        "mean": 186.112,
+        "std": 26.149,
+        "min": 12.704,
+        "max": 246.754
+      },
+      "mean_b": {
+        "mean": 180.154,
+        "std": 31.81,
+        "min": 8.209,
+        "max": 244.375
+      },
+      "std_r": {
+        "mean": 52.974,
+        "std": 19.69,
+        "min": 8.817,
+        "max": 107.654
+      },
+      "std_g": {
+        "mean": 50.948,
+        "std": 19.813,
+        "min": 10.296,
+        "max": 110.965
+      },
+      "std_b": {
+        "mean": 58.29,
+        "std": 18.286,
+        "min": 12.62,
+        "max": 113.595
+      },
+      "white_bg_border_ratio": {
+        "mean": 0.189,
+        "std": 0.256,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    "by_class": {
+      "aculus_olearius": {
+        "mean_r": 187.129,
+        "mean_g": 188.969,
+        "mean_b": 185.439,
+        "std_r": 55.462,
+        "std_g": 52.619,
+        "std_b": 60.676,
+        "brightness_mean": 187.998,
+        "white_bg_border_ratio": 0.223,
+        "count": 2093
+      },
+      "antracnosis": {
+        "mean_r": 145.573,
+        "mean_g": 145.179,
+        "mean_b": 111.689,
+        "std_r": 68.059,
+        "std_g": 68.564,
+        "std_b": 68.329,
+        "brightness_mean": 141.482,
+        "white_bg_border_ratio": 0.134,
+        "count": 248
+      },
+      "cochinilla_tizne": {
+        "mean_r": 187.976,
+        "mean_g": 178.724,
+        "mean_b": 165.079,
+        "std_r": 68.793,
+        "std_g": 64.732,
+        "std_b": 68.816,
+        "brightness_mean": 179.943,
+        "white_bg_border_ratio": 0.28,
+        "count": 1451
+      },
+      "deficiencia_nutricional": {
+        "mean_r": 206.599,
+        "mean_g": 212.066,
+        "mean_b": 223.625,
+        "std_r": 35.512,
+        "std_g": 40.568,
+        "std_b": 54.483,
+        "brightness_mean": 211.74,
+        "white_bg_border_ratio": 0.195,
+        "count": 253
+      },
+      "fumagina": {
+        "mean_r": 199.584,
+        "mean_g": 206.744,
+        "mean_b": 220.511,
+        "std_r": 48.579,
+        "std_g": 50.779,
+        "std_b": 58.311,
+        "brightness_mean": 206.164,
+        "white_bg_border_ratio": 0.137,
+        "count": 237
+      },
+      "repilo": {
+        "mean_r": 183.274,
+        "mean_g": 184.986,
+        "mean_b": 180.415,
+        "std_r": 43.583,
+        "std_g": 43.533,
+        "std_b": 54.809,
+        "brightness_mean": 183.946,
+        "white_bg_border_ratio": 0.097,
+        "count": 3466
+      },
+      "sano": {
+        "mean_r": 192.053,
+        "mean_g": 189.797,
+        "mean_b": 183.827,
+        "std_r": 54.771,
+        "std_g": 51.165,
+        "std_b": 56.292,
+        "brightness_mean": 189.789,
+        "white_bg_border_ratio": 0.232,
+        "count": 3908
+      },
+      "tuberculosis": {
+        "mean_r": 129.942,
+        "mean_g": 126.796,
+        "mean_b": 106.456,
+        "std_r": 64.276,
+        "std_g": 62.163,
+        "std_b": 62.086,
+        "brightness_mean": 125.422,
+        "white_bg_border_ratio": 0.046,
+        "count": 252
+      },
+      "virosis": {
+        "mean_r": 214.681,
+        "mean_g": 217.769,
+        "mean_b": 222.481,
+        "std_r": 37.841,
+        "std_g": 38.228,
+        "std_b": 46.727,
+        "brightness_mean": 217.362,
+        "white_bg_border_ratio": 0.214,
+        "count": 249
+      }
+    },
+    "by_source": {
+      "Olive Leaf Disease (Edincik)": {
+        "mean_r": 196.63,
+        "mean_g": 197.408,
+        "mean_b": 193.427,
+        "std_r": 89.972,
+        "std_g": 88.746,
+        "std_b": 95.112,
+        "brightness_mean": 196.728,
+        "white_bg_border_ratio": 0.976,
+        "count": 117
+      },
+      "Olive Leaf Disease — Clean Unified Dataset": {
+        "mean_r": 186.748,
+        "mean_g": 185.6,
+        "mean_b": 178.883,
+        "std_r": 57.669,
+        "std_g": 55.98,
+        "std_b": 62.881,
+        "brightness_mean": 185.174,
+        "white_bg_border_ratio": 0.221,
+        "count": 6541
+      },
+      "Olive Leaf Image Dataset": {
+        "mean_r": 180.441,
+        "mean_g": 180.939,
+        "mean_b": 176.529,
+        "std_r": 38.236,
+        "std_g": 35.905,
+        "std_b": 45.931,
+        "brightness_mean": 180.276,
+        "white_bg_border_ratio": 0.024,
+        "count": 947
+      },
+      "Olive's Leaf Diseases (Roboflow)": {
+        "mean_r": 188.193,
+        "mean_g": 187.634,
+        "mean_b": 182.393,
+        "std_r": 48.341,
+        "std_g": 45.877,
+        "std_b": 53.318,
+        "brightness_mean": 187.195,
+        "white_bg_border_ratio": 0.157,
+        "count": 4552
+      }
+    },
+    "by_color_mode": {
+      "RGB": {
+        "mean_r": 186.676,
+        "mean_g": 185.854,
+        "mean_b": 179.842,
+        "std_r": 51.952,
+        "std_g": 49.903,
+        "std_b": 57.276,
+        "brightness_mean": 185.408,
+        "white_bg_border_ratio": 0.168,
+        "count": 11836
+      },
+      "RGBA": {
+        "mean_r": 194.892,
+        "mean_g": 195.633,
+        "mean_b": 191.659,
+        "std_r": 90.646,
+        "std_g": 89.503,
+        "std_b": 95.704,
+        "brightness_mean": 194.965,
+        "white_bg_border_ratio": 0.975,
+        "count": 321
+      }
+    },
+    "white_bg_gt_080_by_class": {
+      "aculus_olearius": {
+        "count": 12,
+        "ratio": 0.0057
+      },
+      "antracnosis": {
+        "count": 7,
+        "ratio": 0.0282
+      },
+      "cochinilla_tizne": {
+        "count": 10,
+        "ratio": 0.0069
+      },
+      "deficiencia_nutricional": {
+        "count": 0,
+        "ratio": 0.0
+      },
+      "fumagina": {
+        "count": 2,
+        "ratio": 0.0084
+      },
+      "repilo": {
+        "count": 21,
+        "ratio": 0.0061
+      },
+      "sano": {
+        "count": 370,
+        "ratio": 0.0947
+      },
+      "tuberculosis": {
+        "count": 0,
+        "ratio": 0.0
+      },
+      "virosis": {
+        "count": 0,
+        "ratio": 0.0
+      }
+    }
+  },
+  "source_and_leakage": {
+    "exact_source_mapping_available": true,
+    "secondary_compilation_limitation": "Olive Leaf Disease — Clean Unified Dataset (6,541 images) is itself a secondary compilation; its original primary source per image is not recorded in annotations/labels.csv.",
+    "source_counts": {
+      "Olive Leaf Disease — Clean Unified Dataset": 6541,
+      "Olive's Leaf Diseases (Roboflow)": 4552,
+      "Olive Leaf Image Dataset": 947,
+      "Olive Leaf Disease (Edincik)": 117
+    },
+    "source_by_split": {
+      "Olive Leaf Disease (Edincik)": {
+        "train": 108,
+        "val": 6,
+        "test": 3
+      },
+      "Olive Leaf Disease — Clean Unified Dataset": {
+        "train": 5235,
+        "val": 652,
+        "test": 654
+      },
+      "Olive Leaf Image Dataset": {
+        "train": 752,
+        "val": 92,
+        "test": 103
+      },
+      "Olive's Leaf Diseases (Roboflow)": {
+        "train": 3714,
+        "val": 428,
+        "test": 410
+      }
+    },
+    "source_by_class": {
+      "Olive Leaf Disease (Edincik)": {
+        "sano": 117,
+        "repilo": 0,
+        "aculus_olearius": 0,
+        "cochinilla_tizne": 0,
+        "deficiencia_nutricional": 0,
+        "tuberculosis": 0,
+        "virosis": 0,
+        "antracnosis": 0,
+        "fumagina": 0
+      },
+      "Olive Leaf Disease — Clean Unified Dataset": {
+        "sano": 811,
+        "repilo": 1824,
+        "aculus_olearius": 1257,
+        "cochinilla_tizne": 1451,
+        "deficiencia_nutricional": 253,
+        "tuberculosis": 211,
+        "virosis": 249,
+        "antracnosis": 248,
+        "fumagina": 237
+      },
+      "Olive Leaf Image Dataset": {
+        "sano": 252,
+        "repilo": 406,
+        "aculus_olearius": 289,
+        "cochinilla_tizne": 0,
+        "deficiencia_nutricional": 0,
+        "tuberculosis": 0,
+        "virosis": 0,
+        "antracnosis": 0,
+        "fumagina": 0
+      },
+      "Olive's Leaf Diseases (Roboflow)": {
+        "sano": 2728,
+        "repilo": 1236,
+        "aculus_olearius": 547,
+        "cochinilla_tizne": 0,
+        "deficiencia_nutricional": 0,
+        "tuberculosis": 41,
+        "virosis": 0,
+        "antracnosis": 0,
+        "fumagina": 0
+      }
+    }
+  },
+  "sha256_exact_duplicate_groups": 0,
+  "near_duplicates": {
+    "method": "pHash_64bit_DCT + dHash_64bit + MultiIndexHashing_7slices",
+    "max_phash_distance": 4,
+    "max_dhash_distance_for_loose": 10,
+    "total_images_indexed": 12157,
+    "mih_candidate_pairs_compared": 2354394,
+    "brute_force_pairs_avoided": 71535852,
+    "raw_phash_counts": {
+      "d0": {
+        "pairs": 1858,
+        "cross_class": 253,
+        "cross_split": 600
+      },
+      "d_le_2": {
+        "pairs": 2551,
+        "cross_class": 586,
+        "cross_split": 840
+      },
+      "d_le_4": {
+        "pairs": 4348,
+        "cross_class": 1585,
+        "cross_split": 1409
+      }
+    },
+    "flagged_pairs_count": 3466,
+    "unique_images_flagged_count": 4601,
+    "cross_class_flagged_pairs": 1007,
+    "cross_split_flagged_pairs": 1140,
+    "same_class_same_split_flagged_pairs": 1660
+  },
+  "global_intensity_hist16": [
+    83435224.0,
+    71191759.0,
+    111958822.0,
+    122963480.0,
+    121327163.0,
+    120084457.0,
+    117115313.0,
+    117361246.0,
+    140019511.0,
+    207219880.0,
+    355524047.0,
+    672134300.0,
+    802817363.0,
+    676511437.0,
+    381590236.0,
+    1023186658.0
+  ],
+  "outputs": {
+    "features_csv": "E:\\agr1812\\AgriSmartAI\\reports\\eda\\classification_image_features.csv",
+    "near_duplicates_csv": "E:\\agr1812\\AgriSmartAI\\reports\\eda\\near_duplicates_candidates.csv",
+    "figures": {
+      "class_distribution": "E:\\agr1812\\AgriSmartAI\\reports\\eda\\figures\\class_distribution.png",
+      "class_distribution_by_split": "E:\\agr1812\\AgriSmartAI\\reports\\eda\\figures\\class_distribution_by_split.png",
+      "image_width_distribution": "E:\\agr1812\\AgriSmartAI\\reports\\eda\\figures\\image_width_distribution.png",
+      "image_height_distribution": "E:\\agr1812\\AgriSmartAI\\reports\\eda\\figures\\image_height_distribution.png",
+      "aspect_ratio_distribution": "E:\\agr1812\\AgriSmartAI\\reports\\eda\\figures\\aspect_ratio_distribution.png",
+      "image_format_distribution": "E:\\agr1812\\AgriSmartAI\\reports\\eda\\figures\\image_format_distribution.png",
+      "color_mode_distribution": "E:\\agr1812\\AgriSmartAI\\reports\\eda\\figures\\color_mode_distribution.png",
+      "brightness_distribution": "E:\\agr1812\\AgriSmartAI\\reports\\eda\\figures\\brightness_distribution.png",
+      "contrast_distribution": "E:\\agr1812\\AgriSmartAI\\reports\\eda\\figures\\contrast_distribution.png",
+      "sharpness_distribution": "E:\\agr1812\\AgriSmartAI\\reports\\eda\\figures\\sharpness_distribution.png",
+      "rgb_distribution": "E:\\agr1812\\AgriSmartAI\\reports\\eda\\figures\\rgb_distribution.png",
+      "rgba_analysis": "E:\\agr1812\\AgriSmartAI\\reports\\eda\\figures\\rgba_analysis.png"
+    },
+    "contact_sheets": {
+      "overview_9classes_grid": "E:\\agr1812\\AgriSmartAI\\reports\\eda\\figures\\contact_sheets\\overview_9classes_grid.png",
+      "contact_sheet_sano": "E:\\agr1812\\AgriSmartAI\\reports\\eda\\figures\\contact_sheets\\contact_sheet_sano.png",
+      "contact_sheet_repilo": "E:\\agr1812\\AgriSmartAI\\reports\\eda\\figures\\contact_sheets\\contact_sheet_repilo.png",
+      "contact_sheet_aculus_olearius": "E:\\agr1812\\AgriSmartAI\\reports\\eda\\figures\\contact_sheets\\contact_sheet_aculus_olearius.png",
+      "contact_sheet_cochinilla_tizne": "E:\\agr1812\\AgriSmartAI\\reports\\eda\\figures\\contact_sheets\\contact_sheet_cochinilla_tizne.png",
+      "contact_sheet_deficiencia_nutricional": "E:\\agr1812\\AgriSmartAI\\reports\\eda\\figures\\contact_sheets\\contact_sheet_deficiencia_nutricional.png",
+      "contact_sheet_tuberculosis": "E:\\agr1812\\AgriSmartAI\\reports\\eda\\figures\\contact_sheets\\contact_sheet_tuberculosis.png",
+      "contact_sheet_virosis": "E:\\agr1812\\AgriSmartAI\\reports\\eda\\figures\\contact_sheets\\contact_sheet_virosis.png",
+      "contact_sheet_antracnosis": "E:\\agr1812\\AgriSmartAI\\reports\\eda\\figures\\contact_sheets\\contact_sheet_antracnosis.png",
+      "contact_sheet_fumagina": "E:\\agr1812\\AgriSmartAI\\reports\\eda\\figures\\contact_sheets\\contact_sheet_fumagina.png"
+    }
+  }
+}
